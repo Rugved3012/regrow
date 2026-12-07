@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Regrow: a living image that heals itself</title>
+<meta name="description" content="Every pixel runs the same tiny neural network. Together they grow a gecko from one cell, and heal it when you cut it. By Rugved Korhale and Nikita Kaner." />
+<style>
+  :root { --bg: #0b0f14; --panel: #121821; --line: #1f2a37; --text: #e6edf3; --muted: #8b98a8; --green: #3ccf7a; --red: #ff6b5e; --amber: #f2b33d; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+  main { max-width: 1040px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: clamp(30px, 5vw, 48px); line-height: 1.1; margin: 0 0 8px; letter-spacing: -0.02em; }
+  .lede { color: var(--muted); font-size: 18px; max-width: 680px; margin: 0 0 28px; }
+  .stage { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 20px; align-items: start; }
+  @media (max-width: 820px) { .stage { grid-template-columns: 1fr; } }
+  .canvas-wrap { background: radial-gradient(circle at 50% 45%, #14202c, var(--bg) 70%); border: 1px solid var(--line); border-radius: 16px; padding: 12px; position: relative; }
+  canvas { width: 100%; aspect-ratio: 1; display: block; image-rendering: pixelated; cursor: crosshair; touch-action: none; border-radius: 10px; }
+  .hint { position: absolute; left: 0; right: 0; bottom: 20px; text-align: center; color: var(--muted); font-size: 14px; pointer-events: none; transition: opacity .6s; }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 18px; display: grid; gap: 16px; }
+  .label { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-bottom: 6px; }
+  .bar { height: 10px; background: #0b1118; border-radius: 99px; overflow: hidden; border: 1px solid var(--line); }
+  .bar > div { height: 100%; width: 0; background: var(--green); transition: width .15s, background .3s; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; }
+  button { font: inherit; font-size: 14px; color: var(--text); background: #1a2330; border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; cursor: pointer; }
+  button:hover { border-color: #3a4a5e; }
+  button.on { background: #1d3a2a; border-color: var(--green); }
+  button:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+  input[type=range] { width: 100%; accent-color: var(--green); }
+  .stat { display: flex; justify-content: space-between; font-variant-numeric: tabular-nums; color: var(--muted); font-size: 14px; }
+  .stat b { color: var(--text); font-weight: 600; }
+  section.explain { margin-top: 48px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+  .card h3 { margin: 0 0 6px; font-size: 16px; }
+  .card p { margin: 0; color: var(--muted); font-size: 15px; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); padding-top: 20px; }
+  a { color: var(--green); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Regrow 🦎</h1>
+  <p class="lede">Every pixel is a cell running the same tiny neural network. Each one sees only its 8 neighbours. Together they grow this gecko from a single cell, and when you cut it, they heal it. <b>Drag across it to cut.</b></p>
+
+  <div class="stage">
+    <div class="canvas-wrap">
+      <canvas id="c" width="560" height="560" aria-label="Neural cellular automaton. Drag to erase cells."></canvas>
+      <div class="hint" id="hint">loading the cells…</div>
+    </div>
+    <aside class="panel">
+      <div>
+        <div class="label">Health (how close to the gecko)</div>
+        <div class="bar"><div id="health"></div></div>
+        <div class="stat" style="margin-top:6px"><span>step <b id="step">0</b></span><span>alive cells <b id="alive">0</b></span></div>
+      </div>
+      <div>
+        <div class="label">Brain</div>
+        <div class="row">
+          <button id="mB" class="on" title="Trained with damage">B: trained to heal</button>
+          <button id="mA" title="Trained without damage">A: grow only</button>
+        </div>
+      </div>
+      <div>
+        <div class="label">Wound it</div>
+        <div class="row">
+          <button data-cut="right">Cut right half</button>
+          <button data-cut="left">Cut left half</button>
+          <button data-cut="top">Cut head off</button>
+          <button data-cut="bottom">Cut tail off</button>
+          <button id="scramble" title="Adds noise to the hidden channels only">Scramble signals</button>
+        </div>
+      </div>
+      <div>
+        <div class="label">Brush size <span id="bsv">5</span> px</div>
+        <input id="brush" type="range" min="2" max="14" value="5" />
+      </div>
+      <div>
+        <div class="label">Speed</div>
+        <input id="speed" type="range" min="1" max="8" value="3" />
+      </div>
+      <div class="row">
+        <button id="reset">Restart from one cell</button>
+        <button id="pause">Pause</button>
+        <button id="hidden" title="Show three of the cells' private channels as colour">Show hidden signals</button>
+      </div>
+    </aside>
+  </div>
+
+  <section class="explain">
+    <div class="card"><h3>1. Sense</h3><p>Each cell reads its 3×3 neighbourhood: its own 16 numbers and how they change left to right and top to bottom.</p></div>
+    <div class="card"><h3>2. Decide</h3><p>The same small network (about 8,000 weights) turns those 48 numbers into a small change to the cell.</p></div>
+    <div class="card"><h3>3. Act, randomly</h3><p>Only a random half of the cells update each step. There is no clock and no boss.</p></div>
+    <div class="card"><h3>Why it heals</h3><p>Training made the gecko an <i>attractor</i>: a shape the system falls back into, like a ball rolling into a valley. Small cuts stay inside the valley. Big ones don't.</p></div>
+  </section>
+
+  <footer>
+    Built by Rugved Korhale &amp; Nikita Kaner · <a href="https://rugved-nikita.vercel.app">All our projects</a> ·
+    Based on <a href="https://distill.pub/2020/growing-ca/">Growing Neural Cellular Automata</a> (Mordvintsev et al., Distill, 2020)
+  </footer>
+</main>
+
+<script type="module">
+import { NCA } from './nca.js';
+
+const cv = document.getElementById('c'), ctx = cv.getContext('2d');
+const hint = document.getElementById('hint');
+const models = {};
+let nca, steps = 0, paused = false, showHidden = false, painting = false;
+
+async function loadModel(name) {
+  if (!models[name]) models[name] = await (await fetch(`models/${name}.json`)).json();
+  return models[name];
+}
+
+async function use(name, keepState) {
+  const old = nca;
+  nca = new NCA(await loadModel(name));
+  if (keepState && old) nca.state.set(old.state); else { nca.seed(); steps = 0; }
+  document.getElementById('mA').classList.toggle('on', name === 'A');
+  document.getElementById('mB').classList.toggle('on', name === 'B');
+}
+
+const off = document.createElement('canvas');
+function draw() {
+  const G = nca.G, N = G * G, s = nca.state;
+  off.width = G; off.height = G;
+  const octx = off.getContext('2d'), img = octx.createImageData(G, G);
+  const bg = [11, 15, 20];
+  for (let i = 0; i < N; i++) {
+    let r, g, b;
+    if (showHidden) {
+      const a = Math.min(1, Math.max(0, s[3 * N + i]));
+      const f = (v) => Math.min(1, Math.max(0, 0.5 + 0.5 * Math.tanh(v)));
+      r = f(s[4 * N + i]) * a; g = f(s[5 * N + i]) * a; b = f(s[6 * N + i]) * a;
+      r = r * 255 + bg[0] * (1 - a); g = g * 255 + bg[1] * (1 - a); b = b * 255 + bg[2] * (1 - a);
+    } else {
+      const a = Math.min(1, Math.max(0, s[3 * N + i]));
+      r = Math.min(1, Math.max(0, s[i])) * 255 + bg[0] * (1 - a);
+      g = Math.min(1, Math.max(0, s[N + i])) * 255 + bg[1] * (1 - a);
+      b = Math.min(1, Math.max(0, s[2 * N + i])) * 255 + bg[2] * (1 - a);
+    }
+    img.data[4 * i] = r; img.data[4 * i + 1] = g; img.data[4 * i + 2] = b; img.data[4 * i + 3] = 255;
+  }
+  octx.putImageData(img, 0, 0);
+  ctx.imageSmoothingEnabled = false;
+  ctx.drawImage(off, 0, 0, cv.width, cv.height);
+
+  const h = nca.health();
+  const bar = document.getElementById('health');
+  bar.style.width = `${Math.round(h * 100)}%`;
+  bar.style.background = h > 0.8 ? 'var(--green)' : h > 0.4 ? 'var(--amber)' : 'var(--red)';
+  document.getElementById('step').textContent = steps;
+  let alive = 0; for (let i = 0; i < N; i++) if (s[3 * N + i] > 0.1) alive++;
+  document.getElementById('alive').textContent = alive;
+}
+
+function loop() {
+  if (!paused) {
+    const k = +document.getElementById('speed').value;
+    for (let i = 0; i < k; i++) { nca.step(); steps++; }
+  }
+  draw();
+  requestAnimationFrame(loop);
+}
+
+function cellAt(e) {
+  const r = cv.getBoundingClientRect();
+  return [((e.clientX - r.left) / r.width) * nca.G, ((e.clientY - r.top) / r.height) * nca.G];
+}
+cv.addEventListener('pointerdown', (e) => { painting = true; cv.setPointerCapture(e.pointerId); const [x, y] = cellAt(e); nca.erase(x, y, +document.getElementById('brush').value); hint.style.opacity = 0; });
+cv.addEventListener('pointermove', (e) => { if (painting) { const [x, y] = cellAt(e); nca.erase(x, y, +document.getElementById('brush').value); } });
+cv.addEventListener('pointerup', () => painting = false);
+document.querySelectorAll('[data-cut]').forEach((b) => b.onclick = () => nca.cutHalf(b.dataset.cut));
+document.getElementById('scramble').onclick = () => nca.scramble(0.4);
+document.getElementById('reset').onclick = () => { nca.seed(); steps = 0; };
+document.getElementById('pause').onclick = (e) => { paused = !paused; e.target.textContent = paused ? 'Play' : 'Pause'; };
+document.getElementById('hidden').onclick = (e) => { showHidden = !showHidden; e.target.classList.toggle('on', showHidden); };
+document.getElementById('mA').onclick = () => use('A', true);
+document.getElementById('mB').onclick = () => use('B', true);
+document.getElementById('brush').oninput = (e) => document.getElementById('bsv').textContent = e.target.value;
+
+await use('B', false);
+hint.textContent = 'growing from one cell… then drag across it to cut';
+setTimeout(() => hint.style.opacity = 0, 6000);
+loop();
+</script>
+</body>
+</html>
