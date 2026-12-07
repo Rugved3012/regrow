@@ -29,7 +29,7 @@ from .target import GRID, PAD, SIZE, load_target
 GROW = 250       # steps to grow from a seed (training used 48-72, plus pool persistence)
 RECOVER = 250    # steps allowed to heal after damage
 RADII = [3, 6, 9, 12, 15, 18]
-LATTICE = 4
+LATTICE = 2  # hole centres every 2 pixels, on the gecko's body only
 CUT_FRACS = [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
 NOISE = [0.05, 0.1, 0.2, 0.4, 0.8, 1.6]
 NOISE_TRIALS = 16
@@ -97,7 +97,10 @@ def experiment(name: str, out: Path) -> dict:
     print(f"[{name}] baseline loss {baseline:.5f}; undamaged runs: {undamaged.count('recovered')}/8 stay a gecko")
 
     yy, xx = torch.meshgrid(torch.arange(GRID), torch.arange(GRID), indexing="ij")
-    centres = [(cy, cx) for cy in range(PAD, PAD + SIZE + 1, LATTICE) for cx in range(PAD, PAD + SIZE + 1, LATTICE)]
+    # only centres on the body: a hole in empty space removes nothing and would always "heal"
+    body = TARGET[0, 3] > 0.1
+    centres = [(cy, cx) for cy in range(PAD, PAD + SIZE, LATTICE) for cx in range(PAD, PAD + SIZE, LATTICE) if body[cy, cx]]
+    print(f"[{name}] {len(centres)} hole centres on the body x {len(RADII)} radii")
 
     # 1. circle map
     circle = []

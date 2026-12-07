@@ -223,15 +223,18 @@ def failure_gallery(results: dict) -> None:
         grown, _ = run(m, seed(1, GRID), GROW)
         yy, xx = torch.meshgrid(torch.arange(GRID), torch.arange(GRID), indexing="ij")
         for o in OUTCOMES:
-            cands = [t for t in res["circle"] if t["outcome"] == o]
-            if not cands:
-                continue
-            t = sorted(cands, key=lambda t: t["r"])[len(cands) // 2]
-            x = grown.clone()
-            x[:, :, ((yy - t["cy"]) ** 2 + (xx - t["cx"]) ** 2) < t["r"] ** 2] = 0
-            wounded = rgb(x)
-            after, _ = run(m, x, RECOVER)
-            rows.append((name, o, t, wounded, rgb(after)))
+            cands = sorted((t for t in res["circle"] if t["outcome"] == o), key=lambda t: t["r"])
+            # the update is random, so a re-run can end differently: keep the first re-run that
+            # really ends in this outcome, and label every example by what happened in the re-run
+            mid = len(cands) // 2
+            for t in (cands[mid:] + cands[:mid])[:12]:
+                x = grown.clone()
+                x[:, :, ((yy - t["cy"]) ** 2 + (xx - t["cx"]) ** 2) < t["r"] ** 2] = 0
+                wounded = rgb(x)
+                after, _ = run(m, x, RECOVER)
+                if classify(after, res["baseline_loss"])[0] == o:
+                    rows.append((name, o, t, wounded, rgb(after)))
+                    break
     if not rows:
         return
     fig, axes = plt.subplots(2, len(rows), figsize=(2.1 * len(rows), 4.6))
