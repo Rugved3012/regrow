@@ -1,6 +1,6 @@
 # Regrow 🦎
 
-> **© 2026 Rugved Korhale & Nikita Kaner. All rights reserved.** The source is shared for viewing only. Please don't copy or reuse it without permission. See [LICENSE](LICENSE).
+> **© 2026 Rugved Korhale & Nikita Kaner.** Released under the [MIT License](LICENSE): you're free to use, modify and share this code, as long as you keep the copyright notice and credit us.
 
 **Repo 4/60 · Neural networks × dynamical systems · Python, PyTorch, plain JavaScript**
 
