@@ -37,7 +37,7 @@ def circle_damage(x: torch.Tensor, rng: np.random.Generator) -> torch.Tensor:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--name", required=True)
-    ap.add_argument("--steps", type=int, default=3000)
+    ap.add_argument("--steps", type=int, default=4000)
     ap.add_argument("--damage", action="store_true")
     ap.add_argument("--batch", type=int, default=8)
     ap.add_argument("--pool", type=int, default=1024)

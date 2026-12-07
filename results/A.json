@@ -1,0 +1,5817 @@
+{
+ "model": "A",
+ "baseline_loss": 1.5186670680122916e-05,
+ "recover_bar": 0.002015186670680123,
+ "target_area": 409.0,
+ "undamaged_recovered": 8,
+ "grow_steps": 250,
+ "recover_steps": 250,
+ "circle": [
+  {
+   "cy": 14,
+   "cx": 26,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.6e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 14,
+   "cx": 28,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 14,
+   "cx": 30,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 16,
+   "cx": 24,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 16,
+   "cx": 26,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 16,
+   "cx": 28,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 4
+  },
+  {
+   "cy": 16,
+   "cx": 30,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 18,
+   "cx": 16,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 18,
+   "cx": 18,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 409,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 18,
+   "cx": 24,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 18,
+   "cx": 26,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 3
+  },
+  {
+   "cy": 18,
+   "cx": 28,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 3
+  },
+  {
+   "cy": 18,
+   "cx": 30,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 18,
+   "cx": 38,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 18,
+   "cx": 40,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 20,
+   "cx": 16,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 409,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 20,
+   "cx": 18,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 20,
+   "cx": 24,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 20,
+   "cx": 26,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 409,
+   "recovery_steps": 2
+  },
+  {
+   "cy": 20,
+   "cx": 28,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 2.4e-05,
+   "area": 408,
+   "recovery_steps": 4
+  },
+  {
+   "cy": 20,
+   "cx": 30,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 2.3e-05,
+   "area": 409,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 20,
+   "cx": 36,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 20,
+   "cx": 38,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.6e-05,
+   "area": 409,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 20,
+   "cx": 40,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 409,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 22,
+   "cx": 18,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 22,
+   "cx": 20,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 409,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 22,
+   "cx": 22,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 22,
+   "cx": 26,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 3
+  },
+  {
+   "cy": 22,
+   "cx": 28,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 4
+  },
+  {
+   "cy": 22,
+   "cx": 30,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 22,
+   "cx": 34,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 22,
+   "cx": 36,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 409,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 24,
+   "cx": 20,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 24,
+   "cx": 22,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 24,
+   "cx": 24,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 24,
+   "cx": 26,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 2
+  },
+  {
+   "cy": 24,
+   "cx": 28,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 3
+  },
+  {
+   "cy": 24,
+   "cx": 30,
+   "r": 3,
+   "outcome": "mutated",
+   "loss": 0.004948,
+   "area": 409,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 32,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 2.8e-05,
+   "area": 407,
+   "recovery_steps": 2
+  },
+  {
+   "cy": 24,
+   "cx": 34,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 24,
+   "cx": 36,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 26,
+   "cx": 22,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 26,
+   "cx": 24,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 2.1e-05,
+   "area": 408,
+   "recovery_steps": 3
+  },
+  {
+   "cy": 26,
+   "cx": 26,
+   "r": 3,
+   "outcome": "mutated",
+   "loss": 0.011248,
+   "area": 418,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 28,
+   "r": 3,
+   "outcome": "mutated",
+   "loss": 0.007825,
+   "area": 410,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 30,
+   "r": 3,
+   "outcome": "mutated",
+   "loss": 0.022406,
+   "area": 408,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 32,
+   "r": 3,
+   "outcome": "mutated",
+   "loss": 0.004103,
+   "area": 423,
+   "recovery_steps": null
+  },
+  {
+   "cy": 28,
+   "cx": 24,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 2
+  },
+  {
+   "cy": 28,
+   "cx": 26,
+   "r": 3,
+   "outcome": "mutated",
+   "loss": 0.00484,
+   "area": 403,
+   "recovery_steps": null
+  },
+  {
+   "cy": 28,
+   "cx": 28,
+   "r": 3,
+   "outcome": "overgrew",
+   "loss": 0.039229,
+   "area": 622,
+   "recovery_steps": null
+  },
+  {
+   "cy": 28,
+   "cx": 30,
+   "r": 3,
+   "outcome": "mutated",
+   "loss": 0.012651,
+   "area": 414,
+   "recovery_steps": null
+  },
+  {
+   "cy": 28,
+   "cx": 32,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 30,
+   "cx": 24,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 2
+  },
+  {
+   "cy": 30,
+   "cx": 26,
+   "r": 3,
+   "outcome": "mutated",
+   "loss": 0.003105,
+   "area": 398,
+   "recovery_steps": null
+  },
+  {
+   "cy": 30,
+   "cx": 28,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 0.001705,
+   "area": 403,
+   "recovery_steps": 197
+  },
+  {
+   "cy": 30,
+   "cx": 30,
+   "r": 3,
+   "outcome": "overgrew",
+   "loss": 0.025177,
+   "area": 621,
+   "recovery_steps": null
+  },
+  {
+   "cy": 30,
+   "cx": 32,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.6e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 32,
+   "cx": 24,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 3.1e-05,
+   "area": 408,
+   "recovery_steps": 2
+  },
+  {
+   "cy": 32,
+   "cx": 26,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 5.8e-05,
+   "area": 408,
+   "recovery_steps": 56
+  },
+  {
+   "cy": 32,
+   "cx": 28,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.6e-05,
+   "area": 408,
+   "recovery_steps": 4
+  },
+  {
+   "cy": 32,
+   "cx": 30,
+   "r": 3,
+   "outcome": "mutated",
+   "loss": 0.025835,
+   "area": 610,
+   "recovery_steps": null
+  },
+  {
+   "cy": 32,
+   "cx": 32,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 34,
+   "cx": 20,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 34,
+   "cx": 22,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 409,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 34,
+   "cx": 24,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 2e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 34,
+   "cx": 26,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.6e-05,
+   "area": 407,
+   "recovery_steps": 4
+  },
+  {
+   "cy": 34,
+   "cx": 28,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 4
+  },
+  {
+   "cy": 34,
+   "cx": 30,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.8e-05,
+   "area": 409,
+   "recovery_steps": 3
+  },
+  {
+   "cy": 34,
+   "cx": 32,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.9e-05,
+   "area": 408,
+   "recovery_steps": 2
+  },
+  {
+   "cy": 34,
+   "cx": 34,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 36,
+   "cx": 18,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 36,
+   "cx": 20,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 36,
+   "cx": 22,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 36,
+   "cx": 26,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 2
+  },
+  {
+   "cy": 36,
+   "cx": 28,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 2
+  },
+  {
+   "cy": 36,
+   "cx": 30,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 409,
+   "recovery_steps": 2
+  },
+  {
+   "cy": 36,
+   "cx": 32,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 3
+  },
+  {
+   "cy": 36,
+   "cx": 34,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 409,
+   "recovery_steps": 2
+  },
+  {
+   "cy": 36,
+   "cx": 36,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 38,
+   "cx": 18,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.6e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 38,
+   "cx": 20,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 38,
+   "cx": 28,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 38,
+   "cx": 30,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 38,
+   "cx": 32,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.6e-05,
+   "area": 408,
+   "recovery_steps": 2
+  },
+  {
+   "cy": 38,
+   "cx": 34,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.6e-05,
+   "area": 408,
+   "recovery_steps": 2
+  },
+  {
+   "cy": 38,
+   "cx": 36,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 38,
+   "cx": 38,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 40,
+   "cx": 16,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 40,
+   "cx": 18,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 40,
+   "cx": 32,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 40,
+   "cx": 34,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 409,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 40,
+   "cx": 38,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 409,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 40,
+   "cx": 40,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 42,
+   "cx": 18,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 42,
+   "cx": 32,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 42,
+   "cx": 34,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 42,
+   "cx": 38,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 409,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 44,
+   "cx": 28,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 44,
+   "cx": 30,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 44,
+   "cx": 32,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 46,
+   "cx": 24,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 46,
+   "cx": 26,
+   "r": 3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 409,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 14,
+   "cx": 26,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 6
+  },
+  {
+   "cy": 14,
+   "cx": 28,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 7
+  },
+  {
+   "cy": 14,
+   "cx": 30,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 7
+  },
+  {
+   "cy": 16,
+   "cx": 24,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 6
+  },
+  {
+   "cy": 16,
+   "cx": 26,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 9
+  },
+  {
+   "cy": 16,
+   "cx": 28,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 409,
+   "recovery_steps": 11
+  },
+  {
+   "cy": 16,
+   "cx": 30,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 9
+  },
+  {
+   "cy": 18,
+   "cx": 16,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 18,
+   "cx": 18,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.7e-05,
+   "area": 407,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 18,
+   "cx": 24,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 11
+  },
+  {
+   "cy": 18,
+   "cx": 26,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 2.9e-05,
+   "area": 410,
+   "recovery_steps": 15
+  },
+  {
+   "cy": 18,
+   "cx": 28,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 16
+  },
+  {
+   "cy": 18,
+   "cx": 30,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 2.8e-05,
+   "area": 410,
+   "recovery_steps": 15
+  },
+  {
+   "cy": 18,
+   "cx": 38,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 18,
+   "cx": 40,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 20,
+   "cx": 16,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 20,
+   "cx": 18,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.6e-05,
+   "area": 409,
+   "recovery_steps": 4
+  },
+  {
+   "cy": 20,
+   "cx": 24,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.6e-05,
+   "area": 408,
+   "recovery_steps": 15
+  },
+  {
+   "cy": 20,
+   "cx": 26,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.6e-05,
+   "area": 408,
+   "recovery_steps": 18
+  },
+  {
+   "cy": 20,
+   "cx": 28,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 20
+  },
+  {
+   "cy": 20,
+   "cx": 30,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 2.2e-05,
+   "area": 407,
+   "recovery_steps": 19
+  },
+  {
+   "cy": 20,
+   "cx": 36,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 11
+  },
+  {
+   "cy": 20,
+   "cx": 38,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 2
+  },
+  {
+   "cy": 20,
+   "cx": 40,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 22,
+   "cx": 18,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 10
+  },
+  {
+   "cy": 22,
+   "cx": 20,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.7e-05,
+   "area": 408,
+   "recovery_steps": 16
+  },
+  {
+   "cy": 22,
+   "cx": 22,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.6e-05,
+   "area": 408,
+   "recovery_steps": 24
+  },
+  {
+   "cy": 22,
+   "cx": 26,
+   "r": 6,
+   "outcome": "mutated",
+   "loss": 0.005544,
+   "area": 407,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 28,
+   "r": 6,
+   "outcome": "mutated",
+   "loss": 0.006371,
+   "area": 408,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 30,
+   "r": 6,
+   "outcome": "mutated",
+   "loss": 0.010792,
+   "area": 400,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 34,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 3.8e-05,
+   "area": 409,
+   "recovery_steps": 61
+  },
+  {
+   "cy": 22,
+   "cx": 36,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 13
+  },
+  {
+   "cy": 24,
+   "cx": 20,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 13
+  },
+  {
+   "cy": 24,
+   "cx": 22,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.6e-05,
+   "area": 409,
+   "recovery_steps": 27
+  },
+  {
+   "cy": 24,
+   "cx": 24,
+   "r": 6,
+   "outcome": "mutated",
+   "loss": 0.008079,
+   "area": 409,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 26,
+   "r": 6,
+   "outcome": "overgrew",
+   "loss": 0.055895,
+   "area": 872,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 28,
+   "r": 6,
+   "outcome": "mutated",
+   "loss": 0.02506,
+   "area": 402,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 30,
+   "r": 6,
+   "outcome": "mutated",
+   "loss": 0.02521,
+   "area": 404,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 32,
+   "r": 6,
+   "outcome": "mutated",
+   "loss": 0.021991,
+   "area": 396,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 34,
+   "r": 6,
+   "outcome": "mutated",
+   "loss": 0.023518,
+   "area": 448,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 36,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 2e-05,
+   "area": 410,
+   "recovery_steps": 8
+  },
+  {
+   "cy": 26,
+   "cx": 22,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 0.000155,
+   "area": 404,
+   "recovery_steps": 56
+  },
+  {
+   "cy": 26,
+   "cx": 24,
+   "r": 6,
+   "outcome": "overgrew",
+   "loss": 0.064695,
+   "area": 936,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 26,
+   "r": 6,
+   "outcome": "overgrew",
+   "loss": 0.04292,
+   "area": 652,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 28,
+   "r": 6,
+   "outcome": "mutated",
+   "loss": 0.049395,
+   "area": 566,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 30,
+   "r": 6,
+   "outcome": "overgrew",
+   "loss": 0.048799,
+   "area": 729,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 32,
+   "r": 6,
+   "outcome": "mutated",
+   "loss": 0.021606,
+   "area": 415,
+   "recovery_steps": null
+  },
+  {
+   "cy": 28,
+   "cx": 24,
+   "r": 6,
+   "outcome": "overgrew",
+   "loss": 0.032468,
+   "area": 614,
+   "recovery_steps": null
+  },
+  {
+   "cy": 28,
+   "cx": 26,
+   "r": 6,
+   "outcome": "overgrew",
+   "loss": 0.034791,
+   "area": 634,
+   "recovery_steps": null
+  },
+  {
+   "cy": 28,
+   "cx": 28,
+   "r": 6,
+   "outcome": "overgrew",
+   "loss": 0.060948,
+   "area": 909,
+   "recovery_steps": null
+  },
+  {
+   "cy": 28,
+   "cx": 30,
+   "r": 6,
+   "outcome": "mutated",
+   "loss": 0.03388,
+   "area": 420,
+   "recovery_steps": null
+  },
+  {
+   "cy": 28,
+   "cx": 32,
+   "r": 6,
+   "outcome": "mutated",
+   "loss": 0.023739,
+   "area": 408,
+   "recovery_steps": null
+  },
+  {
+   "cy": 30,
+   "cx": 24,
+   "r": 6,
+   "outcome": "overgrew",
+   "loss": 0.034712,
+   "area": 632,
+   "recovery_steps": null
+  },
+  {
+   "cy": 30,
+   "cx": 26,
+   "r": 6,
+   "outcome": "overgrew",
+   "loss": 0.041766,
+   "area": 645,
+   "recovery_steps": null
+  },
+  {
+   "cy": 30,
+   "cx": 28,
+   "r": 6,
+   "outcome": "mutated",
+   "loss": 0.023821,
+   "area": 401,
+   "recovery_steps": null
+  },
+  {
+   "cy": 30,
+   "cx": 30,
+   "r": 6,
+   "outcome": "overgrew",
+   "loss": 0.048867,
+   "area": 682,
+   "recovery_steps": null
+  },
+  {
+   "cy": 30,
+   "cx": 32,
+   "r": 6,
+   "outcome": "mutated",
+   "loss": 0.021755,
+   "area": 413,
+   "recovery_steps": null
+  },
+  {
+   "cy": 32,
+   "cx": 24,
+   "r": 6,
+   "outcome": "overgrew",
+   "loss": 0.024059,
+   "area": 615,
+   "recovery_steps": null
+  },
+  {
+   "cy": 32,
+   "cx": 26,
+   "r": 6,
+   "outcome": "mutated",
+   "loss": 0.025574,
+   "area": 604,
+   "recovery_steps": null
+  },
+  {
+   "cy": 32,
+   "cx": 28,
+   "r": 6,
+   "outcome": "mutated",
+   "loss": 0.005373,
+   "area": 400,
+   "recovery_steps": null
+  },
+  {
+   "cy": 32,
+   "cx": 30,
+   "r": 6,
+   "outcome": "mutated",
+   "loss": 0.010168,
+   "area": 403,
+   "recovery_steps": null
+  },
+  {
+   "cy": 32,
+   "cx": 32,
+   "r": 6,
+   "outcome": "mutated",
+   "loss": 0.029016,
+   "area": 610,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 20,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.9e-05,
+   "area": 407,
+   "recovery_steps": 20
+  },
+  {
+   "cy": 34,
+   "cx": 22,
+   "r": 6,
+   "outcome": "overgrew",
+   "loss": 0.02409,
+   "area": 615,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 24,
+   "r": 6,
+   "outcome": "overgrew",
+   "loss": 0.023862,
+   "area": 622,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 26,
+   "r": 6,
+   "outcome": "overgrew",
+   "loss": 0.024349,
+   "area": 629,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 28,
+   "r": 6,
+   "outcome": "mutated",
+   "loss": 0.002924,
+   "area": 405,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 30,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 0.001659,
+   "area": 406,
+   "recovery_steps": 209
+  },
+  {
+   "cy": 34,
+   "cx": 32,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.7e-05,
+   "area": 407,
+   "recovery_steps": 29
+  },
+  {
+   "cy": 34,
+   "cx": 34,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.7e-05,
+   "area": 408,
+   "recovery_steps": 17
+  },
+  {
+   "cy": 36,
+   "cx": 18,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 8
+  },
+  {
+   "cy": 36,
+   "cx": 20,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.6e-05,
+   "area": 408,
+   "recovery_steps": 20
+  },
+  {
+   "cy": 36,
+   "cx": 22,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 7.7e-05,
+   "area": 407,
+   "recovery_steps": 45
+  },
+  {
+   "cy": 36,
+   "cx": 26,
+   "r": 6,
+   "outcome": "overgrew",
+   "loss": 0.025193,
+   "area": 619,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 28,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.7e-05,
+   "area": 408,
+   "recovery_steps": 17
+  },
+  {
+   "cy": 36,
+   "cx": 30,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 5.6e-05,
+   "area": 410,
+   "recovery_steps": 39
+  },
+  {
+   "cy": 36,
+   "cx": 32,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 30
+  },
+  {
+   "cy": 36,
+   "cx": 34,
+   "r": 6,
+   "outcome": "overgrew",
+   "loss": 0.024547,
+   "area": 614,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 36,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 19
+  },
+  {
+   "cy": 38,
+   "cx": 18,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 3
+  },
+  {
+   "cy": 38,
+   "cx": 20,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 9
+  },
+  {
+   "cy": 38,
+   "cx": 28,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 409,
+   "recovery_steps": 10
+  },
+  {
+   "cy": 38,
+   "cx": 30,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.9e-05,
+   "area": 409,
+   "recovery_steps": 67
+  },
+  {
+   "cy": 38,
+   "cx": 32,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 24
+  },
+  {
+   "cy": 38,
+   "cx": 34,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 20
+  },
+  {
+   "cy": 38,
+   "cx": 36,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 14
+  },
+  {
+   "cy": 38,
+   "cx": 38,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 409,
+   "recovery_steps": 5
+  },
+  {
+   "cy": 40,
+   "cx": 16,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 40,
+   "cx": 18,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 40,
+   "cx": 32,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 19
+  },
+  {
+   "cy": 40,
+   "cx": 34,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 19
+  },
+  {
+   "cy": 40,
+   "cx": 38,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 7
+  },
+  {
+   "cy": 40,
+   "cx": 40,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 42,
+   "cx": 18,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 42,
+   "cx": 32,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.6e-05,
+   "area": 408,
+   "recovery_steps": 14
+  },
+  {
+   "cy": 42,
+   "cx": 34,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 10
+  },
+  {
+   "cy": 42,
+   "cx": 38,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 5
+  },
+  {
+   "cy": 44,
+   "cx": 28,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 44,
+   "cx": 30,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 6
+  },
+  {
+   "cy": 44,
+   "cx": 32,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.7e-05,
+   "area": 408,
+   "recovery_steps": 8
+  },
+  {
+   "cy": 46,
+   "cx": 24,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 46,
+   "cx": 26,
+   "r": 6,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 14,
+   "cx": 26,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 3.2e-05,
+   "area": 410,
+   "recovery_steps": 15
+  },
+  {
+   "cy": 14,
+   "cx": 28,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 4.5e-05,
+   "area": 410,
+   "recovery_steps": 13
+  },
+  {
+   "cy": 14,
+   "cx": 30,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 409,
+   "recovery_steps": 15
+  },
+  {
+   "cy": 16,
+   "cx": 24,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.6e-05,
+   "area": 408,
+   "recovery_steps": 19
+  },
+  {
+   "cy": 16,
+   "cx": 26,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.6e-05,
+   "area": 408,
+   "recovery_steps": 17
+  },
+  {
+   "cy": 16,
+   "cx": 28,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 409,
+   "recovery_steps": 18
+  },
+  {
+   "cy": 16,
+   "cx": 30,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.6e-05,
+   "area": 408,
+   "recovery_steps": 20
+  },
+  {
+   "cy": 18,
+   "cx": 16,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 5
+  },
+  {
+   "cy": 18,
+   "cx": 18,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 10
+  },
+  {
+   "cy": 18,
+   "cx": 24,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 7e-05,
+   "area": 408,
+   "recovery_steps": 46
+  },
+  {
+   "cy": 18,
+   "cx": 26,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.7e-05,
+   "area": 408,
+   "recovery_steps": 33
+  },
+  {
+   "cy": 18,
+   "cx": 28,
+   "r": 9,
+   "outcome": "mutated",
+   "loss": 0.005455,
+   "area": 403,
+   "recovery_steps": null
+  },
+  {
+   "cy": 18,
+   "cx": 30,
+   "r": 9,
+   "outcome": "mutated",
+   "loss": 0.005238,
+   "area": 403,
+   "recovery_steps": null
+  },
+  {
+   "cy": 18,
+   "cx": 38,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 3.9e-05,
+   "area": 410,
+   "recovery_steps": 17
+  },
+  {
+   "cy": 18,
+   "cx": 40,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 409,
+   "recovery_steps": 3
+  },
+  {
+   "cy": 20,
+   "cx": 16,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 8
+  },
+  {
+   "cy": 20,
+   "cx": 18,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 4.1e-05,
+   "area": 413,
+   "recovery_steps": 19
+  },
+  {
+   "cy": 20,
+   "cx": 24,
+   "r": 9,
+   "outcome": "mutated",
+   "loss": 0.007632,
+   "area": 409,
+   "recovery_steps": null
+  },
+  {
+   "cy": 20,
+   "cx": 26,
+   "r": 9,
+   "outcome": "mutated",
+   "loss": 0.016196,
+   "area": 403,
+   "recovery_steps": null
+  },
+  {
+   "cy": 20,
+   "cx": 28,
+   "r": 9,
+   "outcome": "mutated",
+   "loss": 0.020868,
+   "area": 402,
+   "recovery_steps": null
+  },
+  {
+   "cy": 20,
+   "cx": 30,
+   "r": 9,
+   "outcome": "mutated",
+   "loss": 0.014495,
+   "area": 397,
+   "recovery_steps": null
+  },
+  {
+   "cy": 20,
+   "cx": 36,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 2.8e-05,
+   "area": 409,
+   "recovery_steps": 28
+  },
+  {
+   "cy": 20,
+   "cx": 38,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.8e-05,
+   "area": 408,
+   "recovery_steps": 21
+  },
+  {
+   "cy": 20,
+   "cx": 40,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 5
+  },
+  {
+   "cy": 22,
+   "cx": 18,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 409,
+   "recovery_steps": 19
+  },
+  {
+   "cy": 22,
+   "cx": 20,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.8e-05,
+   "area": 408,
+   "recovery_steps": 39
+  },
+  {
+   "cy": 22,
+   "cx": 22,
+   "r": 9,
+   "outcome": "mutated",
+   "loss": 0.007544,
+   "area": 407,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 26,
+   "r": 9,
+   "outcome": "mutated",
+   "loss": 0.028545,
+   "area": 394,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 28,
+   "r": 9,
+   "outcome": "mutated",
+   "loss": 0.030266,
+   "area": 400,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 30,
+   "r": 9,
+   "outcome": "mutated",
+   "loss": 0.030675,
+   "area": 404,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 34,
+   "r": 9,
+   "outcome": "mutated",
+   "loss": 0.019877,
+   "area": 400,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 36,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.6e-05,
+   "area": 408,
+   "recovery_steps": 50
+  },
+  {
+   "cy": 24,
+   "cx": 20,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 4e-05,
+   "area": 407,
+   "recovery_steps": 73
+  },
+  {
+   "cy": 24,
+   "cx": 22,
+   "r": 9,
+   "outcome": "overgrew",
+   "loss": 0.042022,
+   "area": 629,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 24,
+   "r": 9,
+   "outcome": "mutated",
+   "loss": 0.040639,
+   "area": 417,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 26,
+   "r": 9,
+   "outcome": "mutated",
+   "loss": 0.034126,
+   "area": 400,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 28,
+   "r": 9,
+   "outcome": "mutated",
+   "loss": 0.046346,
+   "area": 570,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 30,
+   "r": 9,
+   "outcome": "mutated",
+   "loss": 0.034253,
+   "area": 404,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 32,
+   "r": 9,
+   "outcome": "mutated",
+   "loss": 0.030353,
+   "area": 407,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 34,
+   "r": 9,
+   "outcome": "mutated",
+   "loss": 0.032022,
+   "area": 407,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 36,
+   "r": 9,
+   "outcome": "mutated",
+   "loss": 0.021727,
+   "area": 438,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 22,
+   "r": 9,
+   "outcome": "overgrew",
+   "loss": 0.043298,
+   "area": 628,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 24,
+   "r": 9,
+   "outcome": "overgrew",
+   "loss": 0.051906,
+   "area": 654,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 26,
+   "r": 9,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 28,
+   "r": 9,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 30,
+   "r": 9,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 32,
+   "r": 9,
+   "outcome": "mutated",
+   "loss": 0.037781,
+   "area": 409,
+   "recovery_steps": null
+  },
+  {
+   "cy": 28,
+   "cx": 24,
+   "r": 9,
+   "outcome": "mutated",
+   "loss": 0.037991,
+   "area": 409,
+   "recovery_steps": null
+  },
+  {
+   "cy": 28,
+   "cx": 26,
+   "r": 9,
+   "outcome": "mutated",
+   "loss": 0.049122,
+   "area": 558,
+   "recovery_steps": null
+  },
+  {
+   "cy": 28,
+   "cx": 28,
+   "r": 9,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 28,
+   "cx": 30,
+   "r": 9,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 28,
+   "cx": 32,
+   "r": 9,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 30,
+   "cx": 24,
+   "r": 9,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 30,
+   "cx": 26,
+   "r": 9,
+   "outcome": "overgrew",
+   "loss": 0.057405,
+   "area": 725,
+   "recovery_steps": null
+  },
+  {
+   "cy": 30,
+   "cx": 28,
+   "r": 9,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 30,
+   "cx": 30,
+   "r": 9,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 30,
+   "cx": 32,
+   "r": 9,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 32,
+   "cx": 24,
+   "r": 9,
+   "outcome": "overgrew",
+   "loss": 0.037441,
+   "area": 626,
+   "recovery_steps": null
+  },
+  {
+   "cy": 32,
+   "cx": 26,
+   "r": 9,
+   "outcome": "overgrew",
+   "loss": 0.054563,
+   "area": 832,
+   "recovery_steps": null
+  },
+  {
+   "cy": 32,
+   "cx": 28,
+   "r": 9,
+   "outcome": "mutated",
+   "loss": 0.011636,
+   "area": 397,
+   "recovery_steps": null
+  },
+  {
+   "cy": 32,
+   "cx": 30,
+   "r": 9,
+   "outcome": "overgrew",
+   "loss": 0.04062,
+   "area": 641,
+   "recovery_steps": null
+  },
+  {
+   "cy": 32,
+   "cx": 32,
+   "r": 9,
+   "outcome": "overgrew",
+   "loss": 0.052341,
+   "area": 688,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 20,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 0.000412,
+   "area": 408,
+   "recovery_steps": 126
+  },
+  {
+   "cy": 34,
+   "cx": 22,
+   "r": 9,
+   "outcome": "mutated",
+   "loss": 0.024367,
+   "area": 610,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 24,
+   "r": 9,
+   "outcome": "overgrew",
+   "loss": 0.029713,
+   "area": 620,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 26,
+   "r": 9,
+   "outcome": "mutated",
+   "loss": 0.022238,
+   "area": 408,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 28,
+   "r": 9,
+   "outcome": "mutated",
+   "loss": 0.008881,
+   "area": 405,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 30,
+   "r": 9,
+   "outcome": "mutated",
+   "loss": 0.026812,
+   "area": 410,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 32,
+   "r": 9,
+   "outcome": "mutated",
+   "loss": 0.024275,
+   "area": 411,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 34,
+   "r": 9,
+   "outcome": "overgrew",
+   "loss": 0.032471,
+   "area": 670,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 18,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 7.3e-05,
+   "area": 407,
+   "recovery_steps": 56
+  },
+  {
+   "cy": 36,
+   "cx": 20,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 2.1e-05,
+   "area": 407,
+   "recovery_steps": 34
+  },
+  {
+   "cy": 36,
+   "cx": 22,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 0.001682,
+   "area": 404,
+   "recovery_steps": 196
+  },
+  {
+   "cy": 36,
+   "cx": 26,
+   "r": 9,
+   "outcome": "mutated",
+   "loss": 0.002799,
+   "area": 403,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 28,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 0.001096,
+   "area": 405,
+   "recovery_steps": 128
+  },
+  {
+   "cy": 36,
+   "cx": 30,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 0.001843,
+   "area": 405,
+   "recovery_steps": 236
+  },
+  {
+   "cy": 36,
+   "cx": 32,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 2.7e-05,
+   "area": 408,
+   "recovery_steps": 70
+  },
+  {
+   "cy": 36,
+   "cx": 34,
+   "r": 9,
+   "outcome": "overgrew",
+   "loss": 0.025797,
+   "area": 621,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 36,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 49
+  },
+  {
+   "cy": 38,
+   "cx": 18,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 10
+  },
+  {
+   "cy": 38,
+   "cx": 20,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 4e-05,
+   "area": 409,
+   "recovery_steps": 19
+  },
+  {
+   "cy": 38,
+   "cx": 28,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 0.000296,
+   "area": 412,
+   "recovery_steps": 129
+  },
+  {
+   "cy": 38,
+   "cx": 30,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 2.5e-05,
+   "area": 407,
+   "recovery_steps": 49
+  },
+  {
+   "cy": 38,
+   "cx": 32,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 3.8e-05,
+   "area": 408,
+   "recovery_steps": 48
+  },
+  {
+   "cy": 38,
+   "cx": 34,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 38
+  },
+  {
+   "cy": 38,
+   "cx": 36,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 2.5e-05,
+   "area": 410,
+   "recovery_steps": 46
+  },
+  {
+   "cy": 38,
+   "cx": 38,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 21
+  },
+  {
+   "cy": 40,
+   "cx": 16,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 3
+  },
+  {
+   "cy": 40,
+   "cx": 18,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.6e-05,
+   "area": 408,
+   "recovery_steps": 7
+  },
+  {
+   "cy": 40,
+   "cx": 32,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 2.4e-05,
+   "area": 411,
+   "recovery_steps": 39
+  },
+  {
+   "cy": 40,
+   "cx": 34,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 4.4e-05,
+   "area": 413,
+   "recovery_steps": 53
+  },
+  {
+   "cy": 40,
+   "cx": 38,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 17
+  },
+  {
+   "cy": 40,
+   "cx": 40,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 13
+  },
+  {
+   "cy": 42,
+   "cx": 18,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 4
+  },
+  {
+   "cy": 42,
+   "cx": 32,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 29
+  },
+  {
+   "cy": 42,
+   "cx": 34,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 24
+  },
+  {
+   "cy": 42,
+   "cx": 38,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.6e-05,
+   "area": 408,
+   "recovery_steps": 14
+  },
+  {
+   "cy": 44,
+   "cx": 28,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 17
+  },
+  {
+   "cy": 44,
+   "cx": 30,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.6e-05,
+   "area": 410,
+   "recovery_steps": 19
+  },
+  {
+   "cy": 44,
+   "cx": 32,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 20
+  },
+  {
+   "cy": 46,
+   "cx": 24,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 1
+  },
+  {
+   "cy": 46,
+   "cx": 26,
+   "r": 9,
+   "outcome": "recovered",
+   "loss": 1.6e-05,
+   "area": 408,
+   "recovery_steps": 3
+  },
+  {
+   "cy": 14,
+   "cx": 26,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 2.4e-05,
+   "area": 408,
+   "recovery_steps": 27
+  },
+  {
+   "cy": 14,
+   "cx": 28,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 3.1e-05,
+   "area": 409,
+   "recovery_steps": 29
+  },
+  {
+   "cy": 14,
+   "cx": 30,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 24
+  },
+  {
+   "cy": 16,
+   "cx": 24,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.005385,
+   "area": 406,
+   "recovery_steps": null
+  },
+  {
+   "cy": 16,
+   "cx": 26,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.011177,
+   "area": 397,
+   "recovery_steps": null
+  },
+  {
+   "cy": 16,
+   "cx": 28,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.00963,
+   "area": 400,
+   "recovery_steps": null
+  },
+  {
+   "cy": 16,
+   "cx": 30,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.010965,
+   "area": 398,
+   "recovery_steps": null
+  },
+  {
+   "cy": 18,
+   "cx": 16,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 2e-05,
+   "area": 408,
+   "recovery_steps": 19
+  },
+  {
+   "cy": 18,
+   "cx": 18,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 0.000617,
+   "area": 409,
+   "recovery_steps": 37
+  },
+  {
+   "cy": 18,
+   "cx": 24,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.017225,
+   "area": 405,
+   "recovery_steps": null
+  },
+  {
+   "cy": 18,
+   "cx": 26,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.024285,
+   "area": 398,
+   "recovery_steps": null
+  },
+  {
+   "cy": 18,
+   "cx": 28,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.024668,
+   "area": 400,
+   "recovery_steps": null
+  },
+  {
+   "cy": 18,
+   "cx": 30,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.028347,
+   "area": 400,
+   "recovery_steps": null
+  },
+  {
+   "cy": 18,
+   "cx": 38,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 22
+  },
+  {
+   "cy": 18,
+   "cx": 40,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 1.7e-05,
+   "area": 408,
+   "recovery_steps": 24
+  },
+  {
+   "cy": 20,
+   "cx": 16,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 3.7e-05,
+   "area": 408,
+   "recovery_steps": 38
+  },
+  {
+   "cy": 20,
+   "cx": 18,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 0.0001,
+   "area": 410,
+   "recovery_steps": 75
+  },
+  {
+   "cy": 20,
+   "cx": 24,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.029978,
+   "area": 398,
+   "recovery_steps": null
+  },
+  {
+   "cy": 20,
+   "cx": 26,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.032478,
+   "area": 398,
+   "recovery_steps": null
+  },
+  {
+   "cy": 20,
+   "cx": 28,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.044962,
+   "area": 595,
+   "recovery_steps": null
+  },
+  {
+   "cy": 20,
+   "cx": 30,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.033495,
+   "area": 394,
+   "recovery_steps": null
+  },
+  {
+   "cy": 20,
+   "cx": 36,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.011685,
+   "area": 400,
+   "recovery_steps": null
+  },
+  {
+   "cy": 20,
+   "cx": 38,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.021753,
+   "area": 435,
+   "recovery_steps": null
+  },
+  {
+   "cy": 20,
+   "cx": 40,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 3.2e-05,
+   "area": 410,
+   "recovery_steps": 25
+  },
+  {
+   "cy": 22,
+   "cx": 18,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.010986,
+   "area": 408,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 20,
+   "r": 12,
+   "outcome": "overgrew",
+   "loss": 0.056323,
+   "area": 763,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 22,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.028253,
+   "area": 406,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 26,
+   "r": 12,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 28,
+   "r": 12,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 30,
+   "r": 12,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 34,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.035629,
+   "area": 395,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 36,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.023231,
+   "area": 396,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 20,
+   "r": 12,
+   "outcome": "overgrew",
+   "loss": 0.045073,
+   "area": 644,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 22,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.03771,
+   "area": 407,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 24,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.041182,
+   "area": 408,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 26,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.040199,
+   "area": 408,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 28,
+   "r": 12,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 30,
+   "r": 12,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 32,
+   "r": 12,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 34,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.043005,
+   "area": 416,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 36,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.043268,
+   "area": 586,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 22,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.04029,
+   "area": 408,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 24,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.041464,
+   "area": 404,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 26,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.051893,
+   "area": 499,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 28,
+   "r": 12,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 30,
+   "r": 12,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 32,
+   "r": 12,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 28,
+   "cx": 24,
+   "r": 12,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 28,
+   "cx": 26,
+   "r": 12,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 28,
+   "cx": 28,
+   "r": 12,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 28,
+   "cx": 30,
+   "r": 12,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 28,
+   "cx": 32,
+   "r": 12,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 30,
+   "cx": 24,
+   "r": 12,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 30,
+   "cx": 26,
+   "r": 12,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 30,
+   "cx": 28,
+   "r": 12,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 30,
+   "cx": 30,
+   "r": 12,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 30,
+   "cx": 32,
+   "r": 12,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 32,
+   "cx": 24,
+   "r": 12,
+   "outcome": "overgrew",
+   "loss": 0.069274,
+   "area": 977,
+   "recovery_steps": null
+  },
+  {
+   "cy": 32,
+   "cx": 26,
+   "r": 12,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 32,
+   "cx": 28,
+   "r": 12,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 32,
+   "cx": 30,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.041997,
+   "area": 410,
+   "recovery_steps": null
+  },
+  {
+   "cy": 32,
+   "cx": 32,
+   "r": 12,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 20,
+   "r": 12,
+   "outcome": "overgrew",
+   "loss": 0.029245,
+   "area": 620,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 22,
+   "r": 12,
+   "outcome": "overgrew",
+   "loss": 0.044245,
+   "area": 651,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 24,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.032214,
+   "area": 411,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 26,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.015586,
+   "area": 422,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 28,
+   "r": 12,
+   "outcome": "overgrew",
+   "loss": 0.034461,
+   "area": 654,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 30,
+   "r": 12,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 32,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 0.000165,
+   "area": 409,
+   "recovery_steps": 101
+  },
+  {
+   "cy": 34,
+   "cx": 34,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.03271,
+   "area": 409,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 18,
+   "r": 12,
+   "outcome": "overgrew",
+   "loss": 0.02408,
+   "area": 619,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 20,
+   "r": 12,
+   "outcome": "overgrew",
+   "loss": 0.024202,
+   "area": 624,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 22,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.024749,
+   "area": 420,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 26,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.016532,
+   "area": 398,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 28,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.017366,
+   "area": 412,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 30,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 0.000594,
+   "area": 413,
+   "recovery_steps": 159
+  },
+  {
+   "cy": 36,
+   "cx": 32,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.02227,
+   "area": 411,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 34,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.01382,
+   "area": 409,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 36,
+   "r": 12,
+   "outcome": "overgrew",
+   "loss": 0.032094,
+   "area": 623,
+   "recovery_steps": null
+  },
+  {
+   "cy": 38,
+   "cx": 18,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 4e-05,
+   "area": 407,
+   "recovery_steps": 39
+  },
+  {
+   "cy": 38,
+   "cx": 20,
+   "r": 12,
+   "outcome": "overgrew",
+   "loss": 0.02456,
+   "area": 615,
+   "recovery_steps": null
+  },
+  {
+   "cy": 38,
+   "cx": 28,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.008948,
+   "area": 406,
+   "recovery_steps": null
+  },
+  {
+   "cy": 38,
+   "cx": 30,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.008907,
+   "area": 407,
+   "recovery_steps": null
+  },
+  {
+   "cy": 38,
+   "cx": 32,
+   "r": 12,
+   "outcome": "mutated",
+   "loss": 0.007818,
+   "area": 408,
+   "recovery_steps": null
+  },
+  {
+   "cy": 38,
+   "cx": 34,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 6.4e-05,
+   "area": 412,
+   "recovery_steps": 89
+  },
+  {
+   "cy": 38,
+   "cx": 36,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 1.7e-05,
+   "area": 407,
+   "recovery_steps": 45
+  },
+  {
+   "cy": 38,
+   "cx": 38,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 46
+  },
+  {
+   "cy": 40,
+   "cx": 16,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 1.7e-05,
+   "area": 408,
+   "recovery_steps": 15
+  },
+  {
+   "cy": 40,
+   "cx": 18,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 6.8e-05,
+   "area": 408,
+   "recovery_steps": 59
+  },
+  {
+   "cy": 40,
+   "cx": 32,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 0.001346,
+   "area": 409,
+   "recovery_steps": 161
+  },
+  {
+   "cy": 40,
+   "cx": 34,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 2.9e-05,
+   "area": 409,
+   "recovery_steps": 61
+  },
+  {
+   "cy": 40,
+   "cx": 38,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 1.7e-05,
+   "area": 409,
+   "recovery_steps": 54
+  },
+  {
+   "cy": 40,
+   "cx": 40,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 29
+  },
+  {
+   "cy": 42,
+   "cx": 18,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 1.9e-05,
+   "area": 408,
+   "recovery_steps": 18
+  },
+  {
+   "cy": 42,
+   "cx": 32,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 6.3e-05,
+   "area": 408,
+   "recovery_steps": 56
+  },
+  {
+   "cy": 42,
+   "cx": 34,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 1.9e-05,
+   "area": 409,
+   "recovery_steps": 38
+  },
+  {
+   "cy": 42,
+   "cx": 38,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 1.8e-05,
+   "area": 408,
+   "recovery_steps": 30
+  },
+  {
+   "cy": 44,
+   "cx": 28,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 1.8e-05,
+   "area": 409,
+   "recovery_steps": 45
+  },
+  {
+   "cy": 44,
+   "cx": 30,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 1.6e-05,
+   "area": 408,
+   "recovery_steps": 49
+  },
+  {
+   "cy": 44,
+   "cx": 32,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 2.1e-05,
+   "area": 409,
+   "recovery_steps": 33
+  },
+  {
+   "cy": 46,
+   "cx": 24,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 1.7e-05,
+   "area": 408,
+   "recovery_steps": 15
+  },
+  {
+   "cy": 46,
+   "cx": 26,
+   "r": 12,
+   "outcome": "recovered",
+   "loss": 1.7e-05,
+   "area": 408,
+   "recovery_steps": 24
+  },
+  {
+   "cy": 14,
+   "cx": 26,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.019962,
+   "area": 398,
+   "recovery_steps": null
+  },
+  {
+   "cy": 14,
+   "cx": 28,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.019423,
+   "area": 394,
+   "recovery_steps": null
+  },
+  {
+   "cy": 14,
+   "cx": 30,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.020726,
+   "area": 398,
+   "recovery_steps": null
+  },
+  {
+   "cy": 16,
+   "cx": 24,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.026225,
+   "area": 402,
+   "recovery_steps": null
+  },
+  {
+   "cy": 16,
+   "cx": 26,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.030291,
+   "area": 402,
+   "recovery_steps": null
+  },
+  {
+   "cy": 16,
+   "cx": 28,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.028966,
+   "area": 395,
+   "recovery_steps": null
+  },
+  {
+   "cy": 16,
+   "cx": 30,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.029614,
+   "area": 395,
+   "recovery_steps": null
+  },
+  {
+   "cy": 18,
+   "cx": 16,
+   "r": 15,
+   "outcome": "recovered",
+   "loss": 1.6e-05,
+   "area": 408,
+   "recovery_steps": 50
+  },
+  {
+   "cy": 18,
+   "cx": 18,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.018867,
+   "area": 409,
+   "recovery_steps": null
+  },
+  {
+   "cy": 18,
+   "cx": 24,
+   "r": 15,
+   "outcome": "overgrew",
+   "loss": 0.056582,
+   "area": 653,
+   "recovery_steps": null
+  },
+  {
+   "cy": 18,
+   "cx": 26,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.066681,
+   "area": 605,
+   "recovery_steps": null
+  },
+  {
+   "cy": 18,
+   "cx": 28,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.031911,
+   "area": 409,
+   "recovery_steps": null
+  },
+  {
+   "cy": 18,
+   "cx": 30,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.032122,
+   "area": 409,
+   "recovery_steps": null
+  },
+  {
+   "cy": 18,
+   "cx": 38,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.024892,
+   "area": 417,
+   "recovery_steps": null
+  },
+  {
+   "cy": 18,
+   "cx": 40,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.003917,
+   "area": 422,
+   "recovery_steps": null
+  },
+  {
+   "cy": 20,
+   "cx": 16,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.007734,
+   "area": 407,
+   "recovery_steps": null
+  },
+  {
+   "cy": 20,
+   "cx": 18,
+   "r": 15,
+   "outcome": "overgrew",
+   "loss": 0.060271,
+   "area": 859,
+   "recovery_steps": null
+  },
+  {
+   "cy": 20,
+   "cx": 24,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 20,
+   "cx": 26,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 20,
+   "cx": 28,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.04228,
+   "area": 408,
+   "recovery_steps": null
+  },
+  {
+   "cy": 20,
+   "cx": 30,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 20,
+   "cx": 36,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.036299,
+   "area": 406,
+   "recovery_steps": null
+  },
+  {
+   "cy": 20,
+   "cx": 38,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.021129,
+   "area": 408,
+   "recovery_steps": null
+  },
+  {
+   "cy": 20,
+   "cx": 40,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.015755,
+   "area": 403,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 18,
+   "r": 15,
+   "outcome": "overgrew",
+   "loss": 0.059125,
+   "area": 844,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 20,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.037981,
+   "area": 412,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 22,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.03927,
+   "area": 419,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 26,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 28,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 30,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 34,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 36,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.044112,
+   "area": 409,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 20,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.037216,
+   "area": 409,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 22,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.042774,
+   "area": 408,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 24,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 26,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 28,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 30,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 32,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 34,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 36,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 22,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 24,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 26,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 28,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 30,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 32,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 28,
+   "cx": 24,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 28,
+   "cx": 26,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 28,
+   "cx": 28,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 28,
+   "cx": 30,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 28,
+   "cx": 32,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 30,
+   "cx": 24,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 30,
+   "cx": 26,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 30,
+   "cx": 28,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 30,
+   "cx": 30,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 30,
+   "cx": 32,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 32,
+   "cx": 24,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 32,
+   "cx": 26,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 32,
+   "cx": 28,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 32,
+   "cx": 30,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 32,
+   "cx": 32,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 20,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.028526,
+   "area": 408,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 22,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 24,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 26,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 28,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 30,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 32,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 34,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.029173,
+   "area": 417,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 18,
+   "r": 15,
+   "outcome": "overgrew",
+   "loss": 0.046969,
+   "area": 683,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 20,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.033001,
+   "area": 419,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 22,
+   "r": 15,
+   "outcome": "overgrew",
+   "loss": 0.059187,
+   "area": 811,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 26,
+   "r": 15,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 28,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.038586,
+   "area": 420,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 30,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.035261,
+   "area": 409,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 32,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.035342,
+   "area": 411,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 34,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.035117,
+   "area": 407,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 36,
+   "r": 15,
+   "outcome": "overgrew",
+   "loss": 0.043924,
+   "area": 645,
+   "recovery_steps": null
+  },
+  {
+   "cy": 38,
+   "cx": 18,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.008845,
+   "area": 407,
+   "recovery_steps": null
+  },
+  {
+   "cy": 38,
+   "cx": 20,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.016144,
+   "area": 401,
+   "recovery_steps": null
+  },
+  {
+   "cy": 38,
+   "cx": 28,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.027871,
+   "area": 406,
+   "recovery_steps": null
+  },
+  {
+   "cy": 38,
+   "cx": 30,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.029446,
+   "area": 399,
+   "recovery_steps": null
+  },
+  {
+   "cy": 38,
+   "cx": 32,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.034898,
+   "area": 413,
+   "recovery_steps": null
+  },
+  {
+   "cy": 38,
+   "cx": 34,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.027647,
+   "area": 409,
+   "recovery_steps": null
+  },
+  {
+   "cy": 38,
+   "cx": 36,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.01942,
+   "area": 407,
+   "recovery_steps": null
+  },
+  {
+   "cy": 38,
+   "cx": 38,
+   "r": 15,
+   "outcome": "overgrew",
+   "loss": 0.029118,
+   "area": 625,
+   "recovery_steps": null
+  },
+  {
+   "cy": 40,
+   "cx": 16,
+   "r": 15,
+   "outcome": "recovered",
+   "loss": 0.00162,
+   "area": 406,
+   "recovery_steps": 183
+  },
+  {
+   "cy": 40,
+   "cx": 18,
+   "r": 15,
+   "outcome": "recovered",
+   "loss": 0.000115,
+   "area": 408,
+   "recovery_steps": 73
+  },
+  {
+   "cy": 40,
+   "cx": 32,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.010513,
+   "area": 404,
+   "recovery_steps": null
+  },
+  {
+   "cy": 40,
+   "cx": 34,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.010176,
+   "area": 403,
+   "recovery_steps": null
+  },
+  {
+   "cy": 40,
+   "cx": 38,
+   "r": 15,
+   "outcome": "recovered",
+   "loss": 0.000815,
+   "area": 410,
+   "recovery_steps": 159
+  },
+  {
+   "cy": 40,
+   "cx": 40,
+   "r": 15,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408,
+   "recovery_steps": 36
+  },
+  {
+   "cy": 42,
+   "cx": 18,
+   "r": 15,
+   "outcome": "recovered",
+   "loss": 1.6e-05,
+   "area": 408,
+   "recovery_steps": 79
+  },
+  {
+   "cy": 42,
+   "cx": 32,
+   "r": 15,
+   "outcome": "mutated",
+   "loss": 0.00212,
+   "area": 406,
+   "recovery_steps": null
+  },
+  {
+   "cy": 42,
+   "cx": 34,
+   "r": 15,
+   "outcome": "recovered",
+   "loss": 0.000337,
+   "area": 411,
+   "recovery_steps": 61
+  },
+  {
+   "cy": 42,
+   "cx": 38,
+   "r": 15,
+   "outcome": "recovered",
+   "loss": 2e-05,
+   "area": 409,
+   "recovery_steps": 50
+  },
+  {
+   "cy": 44,
+   "cx": 28,
+   "r": 15,
+   "outcome": "recovered",
+   "loss": 0.001769,
+   "area": 403,
+   "recovery_steps": 225
+  },
+  {
+   "cy": 44,
+   "cx": 30,
+   "r": 15,
+   "outcome": "recovered",
+   "loss": 0.000317,
+   "area": 411,
+   "recovery_steps": 113
+  },
+  {
+   "cy": 44,
+   "cx": 32,
+   "r": 15,
+   "outcome": "recovered",
+   "loss": 0.001533,
+   "area": 405,
+   "recovery_steps": 195
+  },
+  {
+   "cy": 46,
+   "cx": 24,
+   "r": 15,
+   "outcome": "recovered",
+   "loss": 0.000169,
+   "area": 411,
+   "recovery_steps": 117
+  },
+  {
+   "cy": 46,
+   "cx": 26,
+   "r": 15,
+   "outcome": "recovered",
+   "loss": 2.8e-05,
+   "area": 409,
+   "recovery_steps": 84
+  },
+  {
+   "cy": 14,
+   "cx": 26,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.049051,
+   "area": 553,
+   "recovery_steps": null
+  },
+  {
+   "cy": 14,
+   "cx": 28,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.050441,
+   "area": 603,
+   "recovery_steps": null
+  },
+  {
+   "cy": 14,
+   "cx": 30,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.031232,
+   "area": 401,
+   "recovery_steps": null
+  },
+  {
+   "cy": 16,
+   "cx": 24,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.03539,
+   "area": 401,
+   "recovery_steps": null
+  },
+  {
+   "cy": 16,
+   "cx": 26,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 16,
+   "cx": 28,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.040083,
+   "area": 410,
+   "recovery_steps": null
+  },
+  {
+   "cy": 16,
+   "cx": 30,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 18,
+   "cx": 16,
+   "r": 18,
+   "outcome": "overgrew",
+   "loss": 0.054632,
+   "area": 682,
+   "recovery_steps": null
+  },
+  {
+   "cy": 18,
+   "cx": 18,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.035163,
+   "area": 408,
+   "recovery_steps": null
+  },
+  {
+   "cy": 18,
+   "cx": 24,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.040233,
+   "area": 408,
+   "recovery_steps": null
+  },
+  {
+   "cy": 18,
+   "cx": 26,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 18,
+   "cx": 28,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 18,
+   "cx": 30,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 18,
+   "cx": 38,
+   "r": 18,
+   "outcome": "overgrew",
+   "loss": 0.050054,
+   "area": 663,
+   "recovery_steps": null
+  },
+  {
+   "cy": 18,
+   "cx": 40,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.026557,
+   "area": 405,
+   "recovery_steps": null
+  },
+  {
+   "cy": 20,
+   "cx": 16,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.030891,
+   "area": 409,
+   "recovery_steps": null
+  },
+  {
+   "cy": 20,
+   "cx": 18,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.035589,
+   "area": 407,
+   "recovery_steps": null
+  },
+  {
+   "cy": 20,
+   "cx": 24,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.044255,
+   "area": 408,
+   "recovery_steps": null
+  },
+  {
+   "cy": 20,
+   "cx": 26,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 20,
+   "cx": 28,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 20,
+   "cx": 30,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 20,
+   "cx": 36,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 20,
+   "cx": 38,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 20,
+   "cx": 40,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.036472,
+   "area": 407,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 18,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.042407,
+   "area": 407,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 20,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.043946,
+   "area": 407,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 22,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 26,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 28,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 30,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 34,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 22,
+   "cx": 36,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 20,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 22,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 24,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 26,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 28,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 30,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 32,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 34,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 24,
+   "cx": 36,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 22,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 24,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 26,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 28,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 30,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 26,
+   "cx": 32,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 28,
+   "cx": 24,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 28,
+   "cx": 26,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 28,
+   "cx": 28,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 28,
+   "cx": 30,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 28,
+   "cx": 32,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 30,
+   "cx": 24,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 30,
+   "cx": 26,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 30,
+   "cx": 28,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 30,
+   "cx": 30,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 30,
+   "cx": 32,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 32,
+   "cx": 24,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 32,
+   "cx": 26,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 32,
+   "cx": 28,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 32,
+   "cx": 30,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 32,
+   "cx": 32,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 20,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 22,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 24,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 26,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 28,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 30,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 32,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 34,
+   "cx": 34,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 18,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.041168,
+   "area": 410,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 20,
+   "r": 18,
+   "outcome": "overgrew",
+   "loss": 0.059602,
+   "area": 874,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 22,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 26,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 28,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 30,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 32,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 34,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 36,
+   "cx": 36,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 38,
+   "cx": 18,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.035174,
+   "area": 408,
+   "recovery_steps": null
+  },
+  {
+   "cy": 38,
+   "cx": 20,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.031216,
+   "area": 403,
+   "recovery_steps": null
+  },
+  {
+   "cy": 38,
+   "cx": 28,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.018605,
+   "area": 410,
+   "recovery_steps": null
+  },
+  {
+   "cy": 38,
+   "cx": 30,
+   "r": 18,
+   "outcome": "overgrew",
+   "loss": 0.034083,
+   "area": 671,
+   "recovery_steps": null
+  },
+  {
+   "cy": 38,
+   "cx": 32,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 38,
+   "cx": 34,
+   "r": 18,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0,
+   "recovery_steps": null
+  },
+  {
+   "cy": 38,
+   "cx": 36,
+   "r": 18,
+   "outcome": "overgrew",
+   "loss": 0.060239,
+   "area": 696,
+   "recovery_steps": null
+  },
+  {
+   "cy": 38,
+   "cx": 38,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.035165,
+   "area": 411,
+   "recovery_steps": null
+  },
+  {
+   "cy": 40,
+   "cx": 16,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.005551,
+   "area": 400,
+   "recovery_steps": null
+  },
+  {
+   "cy": 40,
+   "cx": 18,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.028442,
+   "area": 406,
+   "recovery_steps": null
+  },
+  {
+   "cy": 40,
+   "cx": 32,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.036144,
+   "area": 414,
+   "recovery_steps": null
+  },
+  {
+   "cy": 40,
+   "cx": 34,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.012778,
+   "area": 411,
+   "recovery_steps": null
+  },
+  {
+   "cy": 40,
+   "cx": 38,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.014075,
+   "area": 417,
+   "recovery_steps": null
+  },
+  {
+   "cy": 40,
+   "cx": 40,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.008222,
+   "area": 411,
+   "recovery_steps": null
+  },
+  {
+   "cy": 42,
+   "cx": 18,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.005638,
+   "area": 401,
+   "recovery_steps": null
+  },
+  {
+   "cy": 42,
+   "cx": 32,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.034249,
+   "area": 605,
+   "recovery_steps": null
+  },
+  {
+   "cy": 42,
+   "cx": 34,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.019511,
+   "area": 409,
+   "recovery_steps": null
+  },
+  {
+   "cy": 42,
+   "cx": 38,
+   "r": 18,
+   "outcome": "overgrew",
+   "loss": 0.037868,
+   "area": 713,
+   "recovery_steps": null
+  },
+  {
+   "cy": 44,
+   "cx": 28,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.007296,
+   "area": 398,
+   "recovery_steps": null
+  },
+  {
+   "cy": 44,
+   "cx": 30,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.007877,
+   "area": 409,
+   "recovery_steps": null
+  },
+  {
+   "cy": 44,
+   "cx": 32,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.007854,
+   "area": 409,
+   "recovery_steps": null
+  },
+  {
+   "cy": 46,
+   "cx": 24,
+   "r": 18,
+   "outcome": "recovered",
+   "loss": 0.001708,
+   "area": 403,
+   "recovery_steps": 204
+  },
+  {
+   "cy": 46,
+   "cx": 26,
+   "r": 18,
+   "outcome": "mutated",
+   "loss": 0.003121,
+   "area": 402,
+   "recovery_steps": null
+  }
+ ],
+ "cuts": [
+  {
+   "side": "left",
+   "fraction": 0.1,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408
+  },
+  {
+   "side": "left",
+   "fraction": 0.2,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408
+  },
+  {
+   "side": "left",
+   "fraction": 0.3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 409
+  },
+  {
+   "side": "left",
+   "fraction": 0.4,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408
+  },
+  {
+   "side": "left",
+   "fraction": 0.5,
+   "outcome": "recovered",
+   "loss": 0.000149,
+   "area": 405
+  },
+  {
+   "side": "left",
+   "fraction": 0.6,
+   "outcome": "overgrew",
+   "loss": 0.064045,
+   "area": 791
+  },
+  {
+   "side": "left",
+   "fraction": 0.7,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0
+  },
+  {
+   "side": "left",
+   "fraction": 0.8,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0
+  },
+  {
+   "side": "left",
+   "fraction": 0.9,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0
+  },
+  {
+   "side": "right",
+   "fraction": 0.1,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408
+  },
+  {
+   "side": "right",
+   "fraction": 0.2,
+   "outcome": "recovered",
+   "loss": 1.6e-05,
+   "area": 409
+  },
+  {
+   "side": "right",
+   "fraction": 0.3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408
+  },
+  {
+   "side": "right",
+   "fraction": 0.4,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408
+  },
+  {
+   "side": "right",
+   "fraction": 0.5,
+   "outcome": "mutated",
+   "loss": 0.009188,
+   "area": 402
+  },
+  {
+   "side": "right",
+   "fraction": 0.6,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0
+  },
+  {
+   "side": "right",
+   "fraction": 0.7,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0
+  },
+  {
+   "side": "right",
+   "fraction": 0.8,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0
+  },
+  {
+   "side": "right",
+   "fraction": 0.9,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0
+  },
+  {
+   "side": "top",
+   "fraction": 0.1,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408
+  },
+  {
+   "side": "top",
+   "fraction": 0.2,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408
+  },
+  {
+   "side": "top",
+   "fraction": 0.3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408
+  },
+  {
+   "side": "top",
+   "fraction": 0.4,
+   "outcome": "recovered",
+   "loss": 3.3e-05,
+   "area": 409
+  },
+  {
+   "side": "top",
+   "fraction": 0.5,
+   "outcome": "mutated",
+   "loss": 0.01124,
+   "area": 398
+  },
+  {
+   "side": "top",
+   "fraction": 0.6,
+   "outcome": "mutated",
+   "loss": 0.032821,
+   "area": 397
+  },
+  {
+   "side": "top",
+   "fraction": 0.7,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0
+  },
+  {
+   "side": "top",
+   "fraction": 0.8,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0
+  },
+  {
+   "side": "top",
+   "fraction": 0.9,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0
+  },
+  {
+   "side": "bottom",
+   "fraction": 0.1,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408
+  },
+  {
+   "side": "bottom",
+   "fraction": 0.2,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408
+  },
+  {
+   "side": "bottom",
+   "fraction": 0.3,
+   "outcome": "recovered",
+   "loss": 1.5e-05,
+   "area": 408
+  },
+  {
+   "side": "bottom",
+   "fraction": 0.4,
+   "outcome": "recovered",
+   "loss": 3.8e-05,
+   "area": 407
+  },
+  {
+   "side": "bottom",
+   "fraction": 0.5,
+   "outcome": "mutated",
+   "loss": 0.002493,
+   "area": 402
+  },
+  {
+   "side": "bottom",
+   "fraction": 0.6,
+   "outcome": "mutated",
+   "loss": 0.023783,
+   "area": 395
+  },
+  {
+   "side": "bottom",
+   "fraction": 0.7,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0
+  },
+  {
+   "side": "bottom",
+   "fraction": 0.8,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0
+  },
+  {
+   "side": "bottom",
+   "fraction": 0.9,
+   "outcome": "died",
+   "loss": 0.041577,
+   "area": 0
+  }
+ ],
+ "noise": [
+  {
+   "sigma": 0.05,
+   "recovered": 16,
+   "died": 0,
+   "overgrew": 0,
+   "mutated": 0
+  },
+  {
+   "sigma": 0.1,
+   "recovered": 16,
+   "died": 0,
+   "overgrew": 0,
+   "mutated": 0
+  },
+  {
+   "sigma": 0.2,
+   "recovered": 15,
+   "died": 0,
+   "overgrew": 1,
+   "mutated": 0
+  },
+  {
+   "sigma": 0.4,
+   "recovered": 1,
+   "died": 0,
+   "overgrew": 15,
+   "mutated": 0
+  },
+  {
+   "sigma": 0.8,
+   "recovered": 0,
+   "died": 0,
+   "overgrew": 16,
+   "mutated": 0
+  },
+  {
+   "sigma": 1.6,
+   "recovered": 0,
+   "died": 0,
+   "overgrew": 16,
+   "mutated": 0
+  }
+ ]
+}
