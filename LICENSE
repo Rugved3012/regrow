@@ -1,0 +1,30 @@
+Copyright (c) 2026 Rugved Korhale and Nikita Kaner. All rights reserved.
+
+This repository and all of its contents (source code, trained models, data
+processing scripts, documentation, images and designs) are the property of
+the copyright holders named above: Rugved Korhale (github.com/Rugved3012) and
+Nikita Kaner (github.com/nikitaa679). Each of them may use, modify and
+distribute this work freely.
+
+The source code is published for viewing and evaluation only. Anyone else may:
+
+  - read the code on GitHub;
+  - use the hosted live demo for its intended purpose.
+
+Without prior written permission from the copyright holders, you may NOT:
+
+  - copy, reproduce or redistribute this code or any substantial part of it;
+  - modify it or create derivative works from it;
+  - use it in another project, product or service, commercial or not;
+  - present it, or work based on it, as your own;
+  - remove or alter this notice.
+
+Forking this repository on GitHub, as allowed by the GitHub Terms of Service,
+does not grant any of the rights listed above.
+
+To request permission, contact the copyright holders through their GitHub
+profiles.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
