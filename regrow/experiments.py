@@ -55,24 +55,31 @@ def run(m: NCA, x: torch.Tensor, steps: int, track: bool = False):
     return x, (torch.stack(losses, 1) if track else None)
 
 
-def classify(x: torch.Tensor, baseline: float) -> list[str]:
+def bar(baseline: float) -> float:
+    """The loss a run must get back under to count as recovered."""
+    return max(2.0 * baseline, baseline + 0.002)
+
+
+def measure(x: torch.Tensor) -> tuple[list[float], list[int]]:
     loss = ((x[:, :4] - TARGET) ** 2).mean(dim=(1, 2, 3))
     area = (x[:, 3] > 0.1).float().sum(dim=(1, 2))
-    out = []
-    for l, a in zip(loss.tolist(), area.tolist()):
-        if a < 0.25 * TARGET_AREA:
-            out.append("died")
-        elif a > 1.5 * TARGET_AREA:
-            out.append("overgrew")
-        elif l <= max(2.0 * baseline, baseline + 0.002):
-            out.append("recovered")
-        else:
-            out.append("mutated")
-    return out
+    return loss.tolist(), [int(a) for a in area.tolist()]
+
+
+def label(loss: float, area: float, threshold: float) -> str:
+    if area < 0.25 * TARGET_AREA:
+        return "died"
+    if area > 1.5 * TARGET_AREA:
+        return "overgrew"
+    return "recovered" if loss <= threshold else "mutated"
+
+
+def classify(x: torch.Tensor, baseline: float) -> list[str]:
+    return [label(l, a, bar(baseline)) for l, a in zip(*measure(x))]
 
 
 def recovery_steps(losses: torch.Tensor, baseline: float) -> list[int | None]:
-    ok = losses <= max(2.0 * baseline, baseline + 0.002)
+    ok = losses <= bar(baseline)
     res = []
     for row in ok.tolist():
         # the first step from which it stays recovered until the end; None if it never settles
@@ -111,8 +118,10 @@ def experiment(name: str, out: Path) -> dict:
         x, losses = run(m, x, RECOVER, track=True)
         labels = classify(x, baseline)
         steps = recovery_steps(losses, baseline)
-        for (cy, cx), lab, st in zip(centres, labels, steps):
-            circle.append({"cy": cy, "cx": cx, "r": r, "outcome": lab, "recovery_steps": st if lab == "recovered" else None})
+        fl, fa = measure(x)
+        for (cy, cx), lab, st, l, a in zip(centres, labels, steps, fl, fa):
+            circle.append({"cy": cy, "cx": cx, "r": r, "outcome": lab, "loss": round(l, 6), "area": a,
+                           "recovery_steps": st if lab == "recovered" else None})
         rate = labels.count("recovered") / len(labels)
         print(f"[{name}] circle r={r:2d}: recovered {rate:.0%}  " + ", ".join(f"{k} {labels.count(k)}" for k in ("died", "overgrew", "mutated")))
 
@@ -132,8 +141,9 @@ def experiment(name: str, out: Path) -> dict:
             else:
                 x[i, :, k_rev:, :] = 0
         x, _ = run(m, x, RECOVER)
-        for f, lab in zip(CUT_FRACS, classify(x, baseline)):
-            cuts.append({"side": side, "fraction": f, "outcome": lab})
+        fl, fa = measure(x)
+        for f, lab, l, a in zip(CUT_FRACS, classify(x, baseline), fl, fa):
+            cuts.append({"side": side, "fraction": f, "outcome": lab, "loss": round(l, 6), "area": a})
     print(f"[{name}] cuts: " + " ".join(f"{c['side'][0]}{int(c['fraction']*100)}:{c['outcome'][0]}" for c in cuts))
 
     # 3. hidden-signal noise
@@ -147,7 +157,8 @@ def experiment(name: str, out: Path) -> dict:
         noise.append({"sigma": s, **{k: labels.count(k) for k in ("recovered", "died", "overgrew", "mutated")}})
         print(f"[{name}] noise sigma={s}: recovered {labels.count('recovered')}/{NOISE_TRIALS}")
 
-    res = {"model": name, "baseline_loss": baseline, "undamaged_recovered": undamaged.count("recovered"),
+    res = {"model": name, "baseline_loss": baseline, "recover_bar": bar(baseline), "target_area": TARGET_AREA,
+           "undamaged_recovered": undamaged.count("recovered"),
            "grow_steps": GROW, "recover_steps": RECOVER, "circle": circle, "cuts": cuts, "noise": noise}
     (out / f"{name}.json").write_text(json.dumps(res, indent=1))
     return res

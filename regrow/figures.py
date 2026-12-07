@@ -17,7 +17,7 @@ import torch
 from matplotlib.colors import ListedColormap
 from PIL import Image
 
-from .experiments import GROW, RADII, RECOVER, TARGET, classify, load, run
+from .experiments import GROW, RADII, RECOVER, TARGET, classify, label, load, run
 from .nca import seed, to_rgb
 from .target import GRID, PAD, SIZE
 
@@ -141,8 +141,15 @@ def survival_curves(results: dict) -> None:
         for r in RADII:
             trials = [t for t in res["circle"] if t["r"] == r]
             rates.append(100 * sum(t["outcome"] == "recovered" for t in trials) / len(trials))
-        label = "A: grow only" if name == "A" else "B: trained with damage"
-        ax.plot(RADII, rates, "o-", color=COLOURS[name], label=label, lw=2)
+        ax.plot(RADII, rates, "o-", color=COLOURS[name], label="A: grow only" if name == "A" else "B: trained with damage", lw=2)
+    # fairness check: B's own baseline is looser, so also judge A by the looser of the two bars
+    if len(results) == 2 and all("loss" in results[n]["circle"][0] for n in results):
+        shared = max(r["recover_bar"] for r in results.values())
+        rates = []
+        for r in RADII:
+            trials = [t for t in results["A"]["circle"] if t["r"] == r]
+            rates.append(100 * sum(label(t["loss"], t["area"], shared) == "recovered" for t in trials) / len(trials))
+        ax.plot(RADII, rates, "o--", color=COLOURS["A"], alpha=0.6, lw=1.5, label="A, judged by B's looser bar")
     ax.set_xlabel("radius of the erased circle (pixels; the gecko is 40 px wide)")
     ax.set_ylabel("% of trials that healed")
     ax.set_ylim(-3, 103)
