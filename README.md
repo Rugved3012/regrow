@@ -123,7 +123,7 @@ A test (`tests/test_web_matches_torch.py`) checks that the browser and PyTorch p
 cd web && python -m http.server 8000     # then open http://localhost:8000
 ```
 
-The live site is published from the `gh-pages` branch, a copy of `web/`.
+The live site is served from the `gh-pages` branch. A GitHub Action (`.github/workflows/publish-playground.yml`) copies `web/` there on every push to `main` that changes it, so the site never falls behind the code.
 
 ## Run it yourself
 
