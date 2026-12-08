@@ -4,6 +4,8 @@
 
 **Repo 4/60 · Neural networks × dynamical systems · Python, PyTorch, plain JavaScript**
 
+**▶ Try it live: [rugved3012.github.io/regrow](https://rugved3012.github.io/regrow/)**
+
 **Built by Rugved Korhale & Nikita Kaner** · [All our projects: rugved-nikita.vercel.app](https://rugved-nikita.vercel.app)
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
@@ -106,6 +108,8 @@ Both models trained for 4,000 steps on a 4-core laptop-class CPU (about 105 minu
 
 ## Try it in your browser
 
+**Live: [rugved3012.github.io/regrow](https://rugved3012.github.io/regrow/)**
+
 `web/` is a playground with no libraries: the same network runs in plain JavaScript (`web/nca.js`), using the weights exported to `web/models/`. You can:
 - drag across the gecko to erase cells
 - cut off its head, tail or a half
@@ -119,7 +123,7 @@ A test (`tests/test_web_matches_torch.py`) checks that the browser and PyTorch p
 cd web && python -m http.server 8000     # then open http://localhost:8000
 ```
 
-The live site is coming next.
+The live site is published from the `gh-pages` branch, a copy of `web/`.
 
 ## Run it yourself
 
