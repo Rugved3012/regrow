@@ -8,6 +8,7 @@
 
 **Built by Rugved Korhale & Nikita Kaner** · [All our projects: rugved-nikita.vercel.app](https://rugved-nikita.vercel.app)
 
+[![Tests](https://github.com/Rugved3012/regrow/actions/workflows/tests.yml/badge.svg)](https://github.com/Rugved3012/regrow/actions/workflows/tests.yml)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-no_libraries-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -117,7 +118,7 @@ Both models trained for 4,000 steps on a 4-core laptop-class CPU (about 105 minu
 - switch between brain A and brain B
 - show the hidden channels as colour
 
-A test (`tests/test_web_matches_torch.py`) checks that the browser and PyTorch produce the same numbers.
+A test (`tests/test_web_matches_torch.py`) checks that the browser and PyTorch produce the same numbers. It runs on every push and pull request (`.github/workflows/tests.yml`).
 
 ```bash
 cd web && python -m http.server 8000     # then open http://localhost:8000
